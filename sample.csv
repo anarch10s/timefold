@@ -1,0 +1,4 @@
+timestamp,source,event
+2026-11-02T09:13:04.125000001+02:00,lab-router,lease granted
+2026-11-02T02:13:04.125-05:00,lab-workstation,desktop unlocked
+2026-11-02T07:13:05Z,lab-router,link check
